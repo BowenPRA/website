@@ -79,6 +79,42 @@
     }
   },
   {
+    "id": "thanksgiving-2026",
+    "page": "/events/thanksgiving-2026/",
+    "school_year": "2026-27",
+    "name": "Thanksgiving",
+    "month": "Nov",
+    "year": "2026",
+    "when": "Thursday 26 November",
+    "summary": "An American-style Thanksgiving lunch for students and their families, in two sittings in the courtyard. More than 100 people came.",
+    "did": [
+      "Upper Secondary students finished the cooking, set up and served the lunch",
+      "Students guessed the price of a basket of shopping in our own version of The Price Is Right",
+      "Students voted for their favourite T-shirt designs from Respect in Action Week"
+    ],
+    "photos": [
+      "class-photos-week-of-23-nov-2026-lunch-from-above",
+      "class-photos-week-of-23-nov-2026-peeling-potatoes",
+      "class-photos-week-of-23-nov-2026-gift-baskets",
+      "class-photos-week-of-23-nov-2026-the-serving-line",
+      "class-photos-week-of-23-nov-2026-green-beans",
+      "class-photos-week-of-23-nov-2026-serving-lunch",
+      "class-photos-week-of-23-nov-2026-thanksgiving-lunch",
+      "class-photos-week-of-23-nov-2026-grating-together"
+    ],
+    "vi": {
+      "name": "Lễ Tạ ơn",
+      "month": "Th11",
+      "when": "Thứ Năm, 26/11",
+      "summary": "Bữa trưa Lễ Tạ ơn theo phong cách Mỹ dành cho các con và gia đình, chia hai lượt ngoài sân. Hơn 100 người đã đến chung vui.",
+      "did": [
+        "Học viên Upper Secondary hoàn tất phần nấu nướng, bày biện và phục vụ bữa trưa",
+        "Các con đoán giá một giỏ hàng siêu thị trong trò chơi theo kiểu The Price Is Right",
+        "Các con bình chọn mẫu áo thun mình thích nhất từ Tuần lễ Respect in Action"
+      ]
+    }
+  },
+  {
     "id": "welcome-back",
     "school_year": "2025-26",
     "name": "Welcome Back Nights",

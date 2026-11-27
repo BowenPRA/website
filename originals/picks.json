@@ -1578,5 +1578,85 @@
       "classroom"
     ],
     "focus": "48% 26%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-peeling-potatoes.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-peeling-potatoes",
+    "alt": "Older students laughing as they peel potatoes for the Thanksgiving lunch",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "50% 25%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-green-beans.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-green-beans",
+    "alt": "Older students trimming green beans for the Thanksgiving lunch with a teacher",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "53% 41%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-grating-together.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-grating-together",
+    "alt": "Two older students grating food onto a plate, getting ready for Thanksgiving",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "54% 37%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-lunch-from-above.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-lunch-from-above",
+    "alt": "Families and children at Thanksgiving lunch on the courtyard grass, seen from above",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "50% 45%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-thanksgiving-lunch.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-thanksgiving-lunch",
+    "alt": "Families and children eating Thanksgiving lunch together at tables on the courtyard grass",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "39% 48%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-the-serving-line.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-the-serving-line",
+    "alt": "Families and children filling their plates along the Thanksgiving serving line",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "31% 55%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-serving-lunch.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-serving-lunch",
+    "alt": "Staff and students serving rice and dishes at the Thanksgiving lunch",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "45% 38%"
+  },
+  {
+    "src": "events/2026_11_23 Class photos week of 23 Nov/curated/class-photos-week-of-23-nov-2026-gift-baskets.jpg",
+    "slug": "class-photos-week-of-23-nov-2026-gift-baskets",
+    "alt": "Children crowding round as an adult holds up a gift basket at Thanksgiving",
+    "taken": "2026-11-23",
+    "tags": [
+      "whole-school"
+    ],
+    "focus": "39% 40%"
   }
 ]

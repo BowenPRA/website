@@ -28,6 +28,7 @@
 
 import sharp from "sharp";
 import { readFile, writeFile, mkdir, stat } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = new URL("..", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
@@ -54,9 +55,18 @@ let existing = {};
 try { existing = JSON.parse(await readFile(DATA, "utf8")); } catch {}
 
 const out = {};
+let kept = 0;
 for (const p of picks) {
   if (!p.slug || !p.src || !p.alt) { console.warn("skipping pick without slug/src/alt:", p); continue; }
   const srcPath = join(ORIGINALS, p.src);
+
+  // originals/ is not in git, so a laptop may lack an original that was built elsewhere: keep what is built.
+  const built = existing[p.slug];
+  if (!force && !existsSync(srcPath) && built && existsSync(join(OUT, `${p.slug}-${built.sizes[0]}.webp`))) {
+    out[p.slug] = { ...built, alt: p.alt, focus: p.focus, ...notes(p) };
+    kept++;
+    continue;
+  }
 
   // optional "trim": true cuts a transparent border off the source first (region is then relative to what is left),
   // plus 2px of its soft edge so padding never repeats a half-clear row
@@ -124,4 +134,5 @@ for (const p of picks) {
 }
 
 await writeFile(DATA, JSON.stringify(out, null, 2) + "\n");
+if (kept) console.log(`kept ${kept} built photo(s) whose original is not on this computer`);
 console.log(`${Object.keys(out).length} photos in ${DATA}`);

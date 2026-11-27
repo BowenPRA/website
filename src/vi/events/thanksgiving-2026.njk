@@ -1,0 +1,94 @@
+---
+layout: layouts/base.njk
+tone: blue
+title: "Lễ Tạ ơn 2026"
+description: "Bữa trưa Lễ Tạ ơn tại Palm River Academy, thứ Năm 26/11/2026: bữa trưa theo phong cách Mỹ dành cho các con và gia đình, chia hai lượt, có các học viên cùng nấu và phục vụ, cùng trò chơi đoán giá."
+permalink: /vi/events/thanksgiving-2026/
+---
+{# Twin of src/events/thanksgiving-2026.njk; see the notes there. Not yet read by Vietnamese staff. #}
+{% set pre = "class-photos-week-of-23-nov-2026-" %}
+{% set post = '/newsletter/2026-27-q2-week-7/' | href(lang) %}
+
+{% set heroPhoto = pre + "lunch-from-above" %}
+{% set heroShape = "" %}
+{% set heroEyebrow = "Sự kiện · Thứ Năm, 26/11/2026" %}
+{% set heroTitle = 'Tiệc trưa <span class="mark">Lễ Tạ ơn</span>' %}
+{% set heroText = "PRA mời các con và gia đình đến dự bữa trưa Lễ Tạ ơn theo phong cách Mỹ. Hơn 100 người đã đến chung vui." %}
+{% include "partials/pagehero.njk" %}
+
+{% set pics = [pre + "peeling-potatoes", pre + "green-beans", pre + "grating-together"] | onSite(photos) %}
+<section>
+  <div class="wrap {{ 'two two--top' if pics.length else 'narrow' }}">
+    <div>
+      <p class="eyebrow">Nấu ăn</p>
+      <h2>Các em vào bếp</h2>
+      <p>Các học viên đã cùng tham gia chuẩn bị bữa ăn. Chiều thứ Tư, các em gọt khoai tây và nhặt đậu que.</p>
+      <p>Sáng thứ Năm, học viên Upper Secondary hoàn tất phần nấu nướng và bày biện, rồi phục vụ bữa trưa cho các gia đình.</p>
+    </div>
+    {% if pics.length %}<div>
+      {% set collageWide = false %}{% set collageArt = false %}{% set collage2up = false %}{% set collageCredit = "" %}
+      {% set collagePhotos = pics %}
+      {% include "partials/collage.njk" %}
+    </div>{% endif %}
+  </div>
+</section>
+
+{% set waveColor = "pale" %}{% include "partials/wave.njk" %}
+{% set pics = [pre + "the-serving-line", pre + "serving-lunch", pre + "thanksgiving-lunch"] | onSite(photos) %}
+<section class="band--pale">
+  <div class="wrap {{ 'two two--top two--flip' if pics.length else 'narrow' }}">
+    <div>
+      <p class="eyebrow eyebrow--blue">Bữa trưa</p>
+      <h2>Hai lượt ăn trưa ngoài sân</h2>
+      <p>Bữa trưa chia làm hai lượt. Các lớp Early Years và Primary ăn trước, từ 11:35 đến 12:25, sau đó đến lượt Lower Secondary và Upper Secondary, từ 12:25 đến 13:15. Ba mẹ đăng ký trước, rồi ngồi ăn cùng con bên những bàn đặt trên sân cỏ. Các gia đình không cần mang theo gì.</p>
+      <p>Thực đơn gồm gà tây và gà, khoai tây nghiền với nước sốt, đậu que và nhiều món ăn kèm khác, cùng món tráng miệng từ bí đỏ.</p>
+    </div>
+    {% if pics.length %}<div>
+      {% set collageWide = false %}{% set collageArt = false %}{% set collage2up = false %}{% set collageCredit = "" %}
+      {% set collagePhotos = pics %}
+      {% include "partials/collage.njk" %}
+    </div>{% endif %}
+  </div>
+</section>
+{% set waveColor = "white" %}{% include "partials/wave.njk" %}
+
+{% set pic = pre + "gift-baskets" %}
+<section>
+  <div class="wrap {{ 'two two--top' if photos[pic] else 'narrow' }}">
+    <div>
+      <p class="eyebrow">Trò chơi</p>
+      <h2>Đoán giá</h2>
+      <p>Trong giờ ăn trưa, PRA tổ chức trò đoán giá theo kiểu chương trình The Price Is Right (Hãy chọn giá đúng). PRA mua một giỏ hàng ở siêu thị, và các con đoán xem cả giỏ hết bao nhiêu tiền. Bạn nào đoán gần đúng nhất được mang giỏ hàng về nhà.</p>
+      <p>Trong Tuần lễ Respect in Action (16/11 đến 20/11), các con thiết kế áo thun thể hiện sự tôn trọng bằng hành động, với hình vẽ tay của chính mình. Tại bữa trưa, các con bình chọn những mẫu áo mình thích nhất.</p>
+    </div>
+    {% if photos[pic] %}<div>
+      <div class="leaf-wrap leaf-wrap--r has-sticker"><span class="sticker sticker--blue sticker--tr">The Price Is Right</span>{% photo pic, "photo--lg photo--tilt-r" %}</div>
+    </div>{% endif %}
+  </div>
+</section>
+
+{% set waveColor = "pale" %}{% include "partials/wave.njk" %}
+<section class="band--pale">
+  <div class="wrap narrow">
+    <p class="eyebrow eyebrow--blue">Early Years</p>
+    <h2>Vòng hoa biết ơn</h2>
+    <p>Trong tuần đó, các bé Nursery và Kindergarten cùng nói về những điều mình biết ơn. Các bé Kindergarten viết lời cảm ơn lên những chiếc lá giấy và làm một vòng hoa biết ơn (Thankful Wreath).</p>
+  </div>
+</section>
+{% set waveColor = "white" %}{% include "partials/wave.njk" %}
+
+<section>
+  <div class="wrap center narrow">
+    <p class="eyebrow eyebrow--blue">Cảm ơn</p>
+    <h2>Cảm ơn mọi người đã đến</h2>
+    <p class="lede">Cảm ơn các gia đình đã đến chung vui, và cảm ơn Mr. Landon, Miss Yvonne, Mr. Seth, các thầy cô Early Years và các em học viên Upper Secondary đã cùng làm nên buổi tiệc.</p>
+    <p class="event-page__links">
+      <a class="btn btn--primary" href="{{ post }}">Đọc bản tin The Palm River Post</a>
+      <a class="btn btn--ghost" href="{{ '/events/' | href(lang) }}">Tất cả sự kiện</a>
+    </p>
+  </div>
+</section>
+
+{% set ctaTitle = "" %}{% set ctaText = "" %}
+{% set waveColor = "blue" %}{% include "partials/wave.njk" %}
+{% include "partials/cta.njk" %}

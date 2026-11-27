@@ -1,0 +1,101 @@
+---
+layout: layouts/base.njk
+tone: blue
+title: "Thanksgiving 2026"
+description: "Our Thanksgiving lunch on Thursday 26 November 2026: an American-style lunch for students and their families in two sittings, cooked and served with help from our students, with a guess-the-price game."
+permalink: /events/thanksgiving-2026/
+---
+{# Facts come from Bowen (2026-11-27), the Palm River Post Q2 Weeks 5, 6 and 7 (sittings, sign-up, menu,
+   "well over 100 people", the thank-yous), Early Years Q2 Week 7 (the Thankful Wreath) and Mr. Seth's
+   "Thankgiving Prep" email to staff (21 Nov: teens on Thursday from 8:30 for the final cooking, setup and serving).
+   The menu is the one the Week 5 Post gave; the kitchen's weekly menu only says "Thanksgiving lunch".
+   The Price Is Right basket was shopping from VinMart (Bowen); the page says "the supermarket".
+   Photos come from The Current's sign-off of the week album "Class photos week of 23 Nov" (p0017 to p0024),
+   named class-photos-week-of-23-nov-2026-<title>; a section shows only those already built (onSite),
+   so the page stands on its own until they are published. Every dated photo is from the first sitting. #}
+{% set pre = "class-photos-week-of-23-nov-2026-" %}
+{% set post = '/newsletter/2026-27-q2-week-7/' | href(lang) %}
+
+{% set heroPhoto = pre + "lunch-from-above" %}
+{% set heroShape = "" %}
+{% set heroEyebrow = "Events · Thursday 26 November 2026" %}
+{% set heroTitle = 'Thanksgiving <span class="mark">lunch</span>' %}
+{% set heroText = "We invited our students and their families to an American-style Thanksgiving lunch. More than 100 people came." %}
+{% include "partials/pagehero.njk" %}
+
+{% set pics = [pre + "peeling-potatoes", pre + "green-beans", pre + "grating-together"] | onSite(photos) %}
+<section>
+  <div class="wrap {{ 'two two--top' if pics.length else 'narrow' }}">
+    <div>
+      <p class="eyebrow">Cooking</p>
+      <h2>Students in the kitchen</h2>
+      <p>Our students helped make the meal. On Wednesday afternoon they peeled potatoes and trimmed green beans.</p>
+      <p>On Thursday, Upper Secondary spent the morning finishing the cooking and setting up, then served lunch to the families.</p>
+    </div>
+    {% if pics.length %}<div>
+      {% set collageWide = false %}{% set collageArt = false %}{% set collage2up = false %}{% set collageCredit = "" %}
+      {% set collagePhotos = pics %}
+      {% include "partials/collage.njk" %}
+    </div>{% endif %}
+  </div>
+</section>
+
+{% set waveColor = "pale" %}{% include "partials/wave.njk" %}
+{% set pics = [pre + "the-serving-line", pre + "serving-lunch", pre + "thanksgiving-lunch"] | onSite(photos) %}
+<section class="band--pale">
+  <div class="wrap {{ 'two two--top two--flip' if pics.length else 'narrow' }}">
+    <div>
+      <p class="eyebrow eyebrow--blue">Lunch</p>
+      <h2>Two lunches in the courtyard</h2>
+      <p>There were two sittings. Early Years and Primary ate first, from 11:35 to 12:25, then Lower and Upper Secondary from 12:25 to 13:15. Parents signed up beforehand and sat with their children at tables on the courtyard grass. Families did not need to bring anything.</p>
+      <p>On the menu: turkey and chicken, mashed potatoes and gravy, green beans and other sides, and a pumpkin dessert.</p>
+    </div>
+    {% if pics.length %}<div>
+      {% set collageWide = false %}{% set collageArt = false %}{% set collage2up = false %}{% set collageCredit = "" %}
+      {% set collagePhotos = pics %}
+      {% include "partials/collage.njk" %}
+    </div>{% endif %}
+  </div>
+</section>
+{% set waveColor = "white" %}{% include "partials/wave.njk" %}
+
+{% set pic = pre + "gift-baskets" %}
+<section>
+  <div class="wrap {{ 'two two--top' if photos[pic] else 'narrow' }}">
+    <div>
+      <p class="eyebrow">Games</p>
+      <h2>Guess the price</h2>
+      <p>During lunch we played our own version of The Price Is Right. We filled a basket with shopping from the supermarket, and students guessed what it all cost. The closest guess took the basket home.</p>
+      <p>During Respect in Action Week (16 to 20 November), students designed T-shirts showing respect in action, with their own hand-drawn art. At the lunch, students voted for their favourites.</p>
+    </div>
+    {% if photos[pic] %}<div>
+      <div class="leaf-wrap leaf-wrap--r has-sticker"><span class="sticker sticker--blue sticker--tr">The Price Is Right</span>{% photo pic, "photo--lg photo--tilt-r" %}</div>
+    </div>{% endif %}
+  </div>
+</section>
+
+{% set waveColor = "pale" %}{% include "partials/wave.njk" %}
+<section class="band--pale">
+  <div class="wrap narrow">
+    <p class="eyebrow eyebrow--blue">Early Years</p>
+    <h2>A Thankful Wreath</h2>
+    <p>In class that week, Nursery and Kindergarten talked about what they are thankful for. Kindergarten wrote their thanks on paper leaves and made a Thankful Wreath.</p>
+  </div>
+</section>
+{% set waveColor = "white" %}{% include "partials/wave.njk" %}
+
+<section>
+  <div class="wrap center narrow">
+    <p class="eyebrow eyebrow--blue">Thank you</p>
+    <h2>To everyone who came</h2>
+    <p class="lede">Thank you to the families who came, and to Mr. Landon, Miss Yvonne, Mr. Seth, our Early Years team and our Upper Secondary students, who made the day happen.</p>
+    <p class="event-page__links">
+      <a class="btn btn--primary" href="{{ post }}">Read the Palm River Post</a>
+      <a class="btn btn--ghost" href="{{ '/events/' | href(lang) }}">All events</a>
+    </p>
+  </div>
+</section>
+
+{% set ctaTitle = "" %}{% set ctaText = "" %}
+{% set waveColor = "blue" %}{% include "partials/wave.njk" %}
+{% include "partials/cta.njk" %}

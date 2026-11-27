@@ -1,5 +1,26 @@
 [
   {
+    "id": "thanksgiving-2026",
+    "kind": "Photos",
+    "tone": "blue",
+    "title": "Thanksgiving lunch",
+    "when": "Thursday 26 November",
+    "text": "Thank you to every family who came. More than 100 people joined our students for an American-style Thanksgiving lunch. See what students did, with photos.",
+    "cta": {
+      "label": "See the photos",
+      "url": "/events/thanksgiving-2026/",
+      "vi": {
+        "label": "Xem ảnh"
+      }
+    },
+    "vi": {
+      "kind": "Hình ảnh",
+      "title": "Tiệc trưa Lễ Tạ ơn",
+      "when": "Thứ Năm, 26/11",
+      "text": "Cảm ơn các gia đình đã đến chung vui. Hơn 100 người đã cùng các con dự bữa trưa Lễ Tạ ơn theo phong cách Mỹ. Mời ba mẹ xem ảnh."
+    }
+  },
+  {
     "id": "q1-showcase-2026",
     "kind": "Photos",
     "tone": "sun",
@@ -18,27 +39,6 @@
       "title": "Showcase Quý 1",
       "when": "Thứ Năm, 15/10",
       "text": "Cảm ơn các gia đình đã đến tham dự. Các con đã trình bày với ba mẹ những gì đã học trong quý, từ vở kịch về cái cây đến các chủ đề Toán và những bữa tiệc tranh luận. Mời ba mẹ xem ảnh."
-    }
-  },
-  {
-    "id": "thanksgiving-2026",
-    "kind": "Coming up",
-    "tone": "blue",
-    "title": "Thanksgiving lunch",
-    "when": "Thursday 26 November",
-    "text": "Families are invited to join us for lunch at our American Thanksgiving celebration. The dates for the rest of the quarter are in this week's Palm River Post.",
-    "cta": {
-      "label": "Read the newsletter",
-      "url": "/newsletter/2026-27-q2-week-1/",
-      "vi": {
-        "label": "Đọc bản tin"
-      }
-    },
-    "vi": {
-      "kind": "Sắp diễn ra",
-      "title": "Tiệc trưa Lễ Tạ ơn",
-      "when": "Thứ Năm, 26/11",
-      "text": "Ba mẹ được mời đến dùng bữa trưa cùng PRA trong dịp Lễ Tạ ơn (Thanksgiving) của Mỹ. Các ngày quan trọng còn lại của quý có trong bản tin The Palm River Post tuần này."
     }
   },
   {
