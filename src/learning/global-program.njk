@@ -28,12 +28,25 @@ description: "The Global Program at Palm River Academy is a 3 week to 3 month pr
   </div>
 </section>
 
+{% set waveColor = "green" %}{% include "partials/wave.njk" %}
+<section class="band--green">
+  <div class="wrap two">
+    <div>
+      <h2>Joining a class already under way</h2>
+      <p>Global Program students join one of our ongoing classes, with its teachers and classmates, and spend the class day as it is: morning lessons, the afternoon classes, and the breaks and lunchtime in between. On the full-day pathway that is the whole day. On a half day it is the morning or the afternoon of that same class.</p>
+      <p>Your child follows the curriculum the class is already working through: Cambridge in Primary and Secondary, and the British EYFS framework in Early Years. There is no separate short-stay course, so what your child covers depends on where the class is in the year. Ask us and we will tell you what your child's class will cover during your stay.</p>
+    </div>
+    <div class="leaf-wrap leaf-wrap--deep">{% photo "global-program-nature-walk", "photo--lg photo--tilt" %}</div>
+  </div>
+</section>
+{% set waveColor = "white" %}{% include "partials/wave.njk" %}
+
 <section class="faq">
   <div class="wrap narrow">
     <h2>Questions traveling families ask</h2>
     <details><summary>When can we start?</summary><p>Send us your dates and your child's age and we will tell you what is open. Stays run from three weeks (six for the Lower Secondary academic and full-day pathways) to three months. Fees are paid before the first day.</p></details>
     <details><summary>Does my child need English?</summary><p>Not for Early Years or the vocational half day: every level of English is welcome. The academic half day and the full day need enough English to follow Cambridge lessons, and we decide case by case after meeting your child.</p></details>
-    <details><summary>Can we try a day first?</summary><p>Yes. Each trial day costs 1,600,000 VND, meals included, and your child can try up to three days. If your child then joins, we take it off the fees.</p></details>
+    <details><summary>Can we try a day first?</summary><p>Yes. Please send the <a href="{{ '/admissions/enroll/' | href(lang) }}">enrollment form</a> before the first trial day, so the teachers know about any allergies and who to call. Each trial day costs 1,600,000 VND, meals included, and your child can try up to three days. If your child then joins, we take it off the fees.</p></details>
     <details><summary>Is lunch included?</summary><p>No, but you can add it: lunch and two snacks, every day. Ask us for the price.</p></details>
   </div>
 </section>
