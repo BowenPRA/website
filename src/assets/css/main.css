@@ -2324,7 +2324,9 @@ tr:last-child td { border-bottom: 0; }
   color: var(--blue-ink); font-weight: 600; text-decoration: none; transition: transform 0.25s var(--bounce);
 }
 .nl-heroc a:hover { transform: translateY(-3px); color: var(--blue-ink); }
-.nl-heroc .ico { width: 18px; height: 18px; color: var(--c-ink); }
+/* beside a cover: under the opening heading, starting at the left, with a small label */
+.nlhead__grid:not(.nlhead__grid--solo) .nl-heroc { justify-content: flex-start; }
+.nl-heroc__h { margin: 4px 0 12px; font-size: var(--t-eyebrow); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--np-ink); }.nl-heroc .ico { width: 18px; height: 18px; color: var(--c-ink); }
 .nl-toc__e, .nl-heroc .nl-toc__e { flex: none; font-size: 18px; line-height: 1; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
 .nl-row--1 { grid-template-columns: minmax(0, 1fr); max-width: 620px; }
 /* when the hero already lists the sections, the list beside them is only for wide screens */
