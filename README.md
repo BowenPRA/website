@@ -29,7 +29,7 @@ Then open http://localhost:8080. Edits under `src/` rebuild automatically.
 | `src/_data/album.js` | Works out the tags behind `/album/`, our own index of every photo on the site |
 | `src/*.njk`, `src/**/*.njk` | The pages |
 | `originals/` | Full-size photos and Wix exports, not in git (too big); see its README |
-| `scripts/images.mjs` | Turns `originals/picks.json` into WebP files in `src/assets/img/photos/` |
+| `scripts/images.mjs` | Turns `originals/picks.json` into WebP files in `src/assets/img/photos/`, with a 720 px size for phones |
 
 ## Deploy
 

@@ -3,7 +3,13 @@
     "src": "photos-jpg/PHOTOS BY CLASS _ 2026-2027/Year 2-3 _ 2026-2027/Q1 -Week 3/IMG_8987.jpg",
     "slug": "hero-cooking-class-hoi-an",
     "aspect": "16:9",
-    "alt": "Students kneading bread dough in a cooking class at Palm River Academy in Hội An"
+    "alt": "Students kneading bread dough in a cooking class at Palm River Academy in Hội An",
+    "phone": [
+      0.175,
+      0,
+      0.375,
+      1
+    ]
   },
   {
     "src": "wix-draft/124001_0a29e0a034d744b790c95ea83f78b718~mv2.jpg",
@@ -91,12 +97,6 @@
     "alt": "Students decorating cupcakes in a cooking class"
   },
   {
-    "src": "wix-current/6c6955_c01febe2d2b04d5eb686bd32cf9539e6~mv2.png",
-    "slug": "gallery-water-play",
-    "aspect": "1:1",
-    "alt": "Children cooling off in the courtyard paddling pool"
-  },
-  {
     "src": "photos-jpg/PHOTOS BY CLASS _ 2026-2027/Year 2-3 _ 2026-2027/Week 7/IMG_9703.jpg",
     "slug": "gallery-reading-corner",
     "aspect": "1:1",
@@ -113,12 +113,6 @@
     "slug": "campus-playground-collage",
     "aspect": "4:3",
     "alt": "The playground, with its climbing frame, turf and treehouse"
-  },
-  {
-    "src": "wix-draft/early-year-PRA.jpg",
-    "slug": "early-years-paddling-pool",
-    "aspect": "4:3",
-    "alt": "Early Years children playing in the pool at break"
   },
   {
     "src": "wix-current/6c6955_8ffca8e185084c329d3dd8e0b5f4f0af~mv2.png",
@@ -1658,5 +1652,74 @@
       "whole-school"
     ],
     "focus": "39% 40%"
+  },
+  {
+    "src": "newsletter-2026-12/early-years-green-painted-hands.jpg",
+    "slug": "early-years-green-painted-hands",
+    "alt": "A Nursery child holding up two green-painted hands after leaf printing",
+    "aspect": "4:5",
+    "region": [
+      0,
+      0.08,
+      1,
+      0.92
+    ]
+  },
+  {
+    "src": "newsletter-2026-12/early-years-smiling-through-the-tyre.jpg",
+    "slug": "early-years-smiling-through-the-tyre",
+    "alt": "A Nursery child smiling through a hanging tyre in the sandpit",
+    "focus": "50% 22%"
+  },
+  {
+    "src": "newsletter-2026-12/early-years-chasing-coloured-balls.jpg",
+    "slug": "early-years-chasing-coloured-balls",
+    "alt": "Kindergarten children chasing coloured balls across the grass to a teacher with a box"
+  },
+  {
+    "src": "newsletter-2026-12/lower-secondary-poster-on-the-turf.jpg",
+    "slug": "lower-secondary-poster-on-the-turf",
+    "alt": "Lower Secondary students lying round one big sheet on the turf, drawing a class poster",
+    "region": [
+      0.03,
+      0.1,
+      0.72,
+      0.77
+    ],
+    "aspect": "5:4"
+  },
+  {
+    "src": "newsletter-2026-12/lower-secondary-timing-reactions.jpg",
+    "slug": "lower-secondary-timing-reactions",
+    "alt": "Lower Secondary students timing their reactions with a falling ruler",
+    "region": [
+      0.08,
+      0,
+      0.62,
+      1
+    ],
+    "focus": "38% 40%"
+  },
+  {
+    "src": "newsletter-2026-12/primary-squeezing-limes-for-lemonade.jpg",
+    "slug": "primary-squeezing-limes-for-lemonade",
+    "alt": "Primary students cutting limes and squeezing the juice for lemonade"
+  },
+  {
+    "src": "newsletter-2026-12/lang-cui-lu-driftwood-village-visit.jpg",
+    "slug": "lang-cui-lu-driftwood-village-visit",
+    "alt": "Kindergarten children and teachers sitting below the painted wood wall at Làng Củi Lũ in Hội An",
+    "region": [
+      0,
+      0.3,
+      1,
+      0.62
+    ],
+    "quality": 62
+  },
+  {
+    "src": "newsletter-2026-12/kindergarten-water-on-paper-feathers.jpg",
+    "slug": "kindergarten-water-on-paper-feathers",
+    "alt": "Kindergarten children squeezing drops of water onto a row of paper feathers"
   }
 ]

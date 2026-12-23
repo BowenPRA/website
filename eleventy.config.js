@@ -1,7 +1,8 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { loc, isVi, toLang, twinPath, basePath } from "./lib/i18n.js";
 import { pick as nlPick, cleanHtml as nlClean, isEnglishOnly as nlIsEnglishOnly, icon as nlIcon, dateLeaf as nlDateLeaf, sitePath as nlSitePath, addDays as nlAddDays } from "./lib/newsletter.js";
-import { renderIssue as nlRender, PAGE_ICONS as NL_PAGE_ICONS } from "./lib/nl-page.js";
+import { renderIssue as nlRender, PAGE_ICONS as NL_PAGE_ICONS, phoneSizes } from "./lib/nl-page.js";
+import { minCss } from "./lib/min-css.js";
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
@@ -10,6 +11,18 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "lib/nl-page.js": "assets/js/nl-page.js" });
   eleventyConfig.addWatchTarget("lib/nl-page.js");
   eleventyConfig.addWatchTarget("src/assets/");
+
+  // The published stylesheet goes out without its comments and spare spaces (lib/min-css.js).
+  eleventyConfig.on("eleventy.after", ({ directories, runMode }) => {
+    const file = `${directories.output}assets/css/main.css`;
+    if (runMode === "build" && existsSync(file)) writeFileSync(file, minCss(readFileSync(file, "utf8")));
+  });
+
+  // "Hội An" and "Đà Nẵng" never split over two lines in a heading.
+  eleventyConfig.addTransform("placeNames", function (html) {
+    if (!String(this.page?.outputPath || "").endsWith(".html")) return html;
+    return html.replace(/<h[1-3][ >][\s\S]*?<\/h[1-3]>/g, (h) => h.replace(/>[^<]+/g, (t) => t.replace(/Hội An/g, "Hội\u00a0An").replace(/Đà Nẵng/g, "Đà\u00a0Nẵng")));
+  });
 
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
 
@@ -173,7 +186,12 @@ export default function (eleventyConfig) {
     const largest = p.sizes[p.sizes.length - 1];
     const alt = String(altFor(this.page, slug, p.alt)).replace(/"/g, "&quot;");
     const focus = p.focus ? ` style="object-position: ${p.focus}"` : "";
-    return `<div class="photo ${classes}"><img src="${base}-${largest}.webp" srcset="${srcset}" sizes="${sizes}" width="${p.width}" height="${p.height}" alt="${alt}"${focus}${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}></div>`;
+    const img = `<img src="${base}-${largest}.webp" srcset="${srcset}" sizes="${phoneSizes(sizes)}" width="${p.width}" height="${p.height}" alt="${alt}"${focus}${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`;
+    // `phone` in picks.json: an upright crop for a photo that fills a phone screen (the home hero),
+    // so a phone gets the part it shows and not the whole wide photo.
+    return p.phone && sizes === "100vw"
+      ? `<div class="photo ${classes}"><picture><source media="(max-width: 559px)" srcset="${base}-phone.webp">${img}</picture></div>`
+      : `<div class="photo ${classes}">${img}</div>`;
   });
 
   // {% cutout "slug" %}

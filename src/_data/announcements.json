@@ -1,5 +1,26 @@
 [
   {
+    "id": "q2-showcase-2026",
+    "kind": "Newsletter",
+    "tone": "sun",
+    "title": "Quarter 2 Showcase",
+    "when": "Monday 14 December",
+    "text": "Thank you to every family who came to see what our students learned this quarter. Together we raised more than 3.8 million VND and collected over 70 kg of rice for Da Nang Go.",
+    "cta": {
+      "label": "Read the newsletter",
+      "url": "/newsletter/2026-27-q2-week-10/",
+      "vi": {
+        "label": "Đọc bản tin"
+      }
+    },
+    "vi": {
+      "kind": "Bản tin",
+      "title": "Showcase Quý 2",
+      "when": "Thứ Hai, 14/12",
+      "text": "Cảm ơn các gia đình đã đến xem các con trình bày những gì đã học trong quý. Chương trình quyên góp nhận được hơn 3,8 triệu đồng và hơn 70 kg gạo cho Da Nang Go."
+    }
+  },
+  {
     "id": "thanksgiving-2026",
     "kind": "Photos",
     "tone": "blue",
@@ -18,27 +39,6 @@
       "title": "Tiệc trưa Lễ Tạ ơn",
       "when": "Thứ Năm, 26/11",
       "text": "Cảm ơn các gia đình đã đến chung vui. Hơn 100 người đã cùng các con dự bữa trưa Lễ Tạ ơn theo phong cách Mỹ. Mời ba mẹ xem ảnh."
-    }
-  },
-  {
-    "id": "q1-showcase-2026",
-    "kind": "Photos",
-    "tone": "sun",
-    "title": "Quarter 1 Showcase",
-    "when": "Thursday 15 October",
-    "text": "Thank you to every family who came. Our students presented what they learned this quarter, from a plant role play to maths topics and dinner party debates. See what they did, with photos.",
-    "cta": {
-      "label": "See the photos",
-      "url": "/events/q1-showcase-2026/",
-      "vi": {
-        "label": "Xem ảnh"
-      }
-    },
-    "vi": {
-      "kind": "Hình ảnh",
-      "title": "Showcase Quý 1",
-      "when": "Thứ Năm, 15/10",
-      "text": "Cảm ơn các gia đình đã đến tham dự. Các con đã trình bày với ba mẹ những gì đã học trong quý, từ vở kịch về cái cây đến các chủ đề Toán và những bữa tiệc tranh luận. Mời ba mẹ xem ảnh."
     }
   },
   {

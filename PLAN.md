@@ -215,7 +215,12 @@ one hand-drawn underline per page, big photos of real students.
   collapse to stacked rows (fee tables use stacked rows).
 - Tap targets at least 44px. Nav is a full-screen sheet with big links.
 - Sticky "Book a visit" button in the bottom right on mobile.
-- Images: `loading="lazy"`, `srcset` for 480 / 960 / 1600 widths, WebP.
+- Images: `loading="lazy"`, `srcset` for 480 / 720 / 960 / 1600 widths, WebP. Phones with 3x screens
+  are told to choose as if they were 2x (`phoneSizes` in `lib/nl-page.js`). The home hero has its own
+  upright crop for phones (`phone` in `picks.json`).
+- The published stylesheet goes out without comments and spare spaces (`lib/min-css.js`); edit `main.css` as usual.
+- The nav bar's real height is `--bar-h` in `main.css`. If the logo's size changes, change it too, or a
+  white strip shows above every hero.
 - No web fonts blocking render (`font-display: swap`), two families max.
 - Page weight target under 500KB on the home page, under 300KB elsewhere.
 - Test on a real phone in Vietnam on 4G before launch.

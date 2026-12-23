@@ -68,7 +68,7 @@ description: "Palm River Academy is an English language center in Hội An for c
     </div>
     <div class="method">
       <div class="method__item">{{ ic.icon("flask", "blue") }}<strong>Real subjects, in English</strong><p>Cambridge English, Maths and Science every morning, with qualified teachers.</p></div>
-      <div class="method__item">{{ ic.icon("whisk", "green") }}<strong>Doing, not drilling</strong><p>Every afternoon is hands-on: cooking, crafts, art, technology, sport.</p></div>
+      <div class="method__item">{{ ic.icon("whisk", "green") }}<strong>Doing, not drilling</strong><p>Every afternoon is <span class="nowrap">hands-on</span>: cooking, crafts, art, technology, sport.</p></div>
       <div class="method__item">{{ ic.icon("chat", "sun") }}<strong>Small enough to talk</strong><p>Classes are small, so every child gets to speak.</p></div>
     </div>
   </div>
@@ -136,7 +136,7 @@ description: "Palm River Academy is an English language center in Hội An for c
       {% photo "gallery-chess-library", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
       {% photo "gallery-twister-game", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
       {% photo "mid-autumn-festival-2026-reaching-for-the-yellow-lion", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
-      {% photo "gallery-water-play", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
+      {% photo "early-years-chasing-coloured-balls", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
       {% photo "gallery-reading-corner", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
       {% photo "mid-autumn-festival-2026-pressing-the-mooncake-mould", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
       {% photo "primary-hands-in", "", "(min-width: 1240px) 280px, (min-width: 720px) 23vw, 70vw" %}
@@ -160,7 +160,7 @@ description: "Palm River Academy is an English language center in Hội An for c
     </div>
     <figure class="film__player">
       <video class="film__video" controls preload="none" playsinline
-        poster="{{ '/assets/video/yearbook-2025-26-poster.webp' | href(lang) }}"
+        data-poster="{{ '/assets/video/yearbook-2025-26-poster.webp' | href(lang) }}"
         src="{{ '/assets/video/yearbook-2025-26.mp4' | href(lang) }}"
         aria-label="Palm River Academy yearbook 2025-26 film"></video>
       <button class="film__play" type="button" aria-label="Play the yearbook film">

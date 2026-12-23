@@ -292,6 +292,16 @@
     if (!reduceMotion) setInterval(function () { if (!reelHeld && !document.hidden) showReel(reelAt + 1); }, 7000);
   }
 
+  // The film's cover picture is fetched when the film comes near the screen, not with the page.
+  document.querySelectorAll("video[data-poster]").forEach(function (video) {
+    function show() { video.poster = video.getAttribute("data-poster"); }
+    if (!("IntersectionObserver" in window)) return show();
+    var near = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { near.disconnect(); show(); }
+    }, { rootMargin: "600px" });
+    near.observe(video);
+  });
+
   // Yearbook film: the big play button starts the video and gets out of the way
   document.querySelectorAll(".film__player").forEach(function (player) {
     var video = player.querySelector("video");
