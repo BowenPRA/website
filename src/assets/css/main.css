@@ -2158,21 +2158,15 @@ tr:last-child td { border-bottom: 0; }
 .nl-fig figcaption, .nl-cover figcaption { display: none; }
 .nl-fig figcaption { margin-top: 10px; font-size: 0.84rem; line-height: 1.45; color: var(--ink-soft); }
 .nl-side .nl-fig .photo { rotate: 1.6deg; }
-@media (max-width: 719px) { .nl-side .nl-fig .photo { aspect-ratio: 4 / 3 !important; } }
-.nl-row { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 26px; }
-.nl-row--3 > :first-child { grid-column: 1 / -1; }
-@media (min-width: 720px) {
-  .nl-row--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .nl-row--3 > :first-child { grid-column: auto; }
+/* Photos in even rows, each in its own shape: nl-page.js gives every photo its share of the row,
+   for a wide column (--wide) and for a phone (--slim). Nothing is cropped. */
+.nl-rows { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
+.nl-rows .photo { flex: none; width: var(--wide); border-radius: 14px; box-shadow: 0 6px 18px rgba(14,42,92,0.13); cursor: zoom-in; }
+.nl-photoset .nl-rows { margin-top: 6px; }
+@media (max-width: 719px) {
+  .nl-rows { gap: 8px; }
+  .nl-rows .photo { width: var(--slim); border-radius: 10px; }
 }
-.nl-row .nl-fig:nth-child(odd) .photo { rotate: -1.2deg; }
-.nl-row .nl-fig:nth-child(even) .photo { rotate: 1.2deg; }
-
-/* taped prints, as in the site's collages; sized to the column */
-.collage.nl-prints { margin-top: 6px; gap: 10px 6px; }
-.collage.nl-prints .photo { flex: 0 1 clamp(132px, 31%, 250px); }
-.collage.nl-prints--2 .photo { flex-basis: clamp(140px, 44%, 340px); }
-@media (max-width: 519px) { .collage.nl-prints .photo { flex-basis: 46%; } }
 
 /* ----- a class corner ----- */
 .nl-class { overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow-sm); }
@@ -2194,7 +2188,7 @@ tr:last-child td { border-bottom: 0; }
 .nl-class__face img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transform: scale(1.55); transform-origin: 50% 8%; }
 .nl-class__face--none .ico { width: 32px; height: 32px; }
 .nl-class__inner { display: grid; gap: 26px; padding: 24px clamp(18px, 3vw, 28px) 28px; }
-.nl-class__inner .nl-row { margin-top: 0; }
+.nl-class__inner > .nl-rows { margin-top: 0; }
 
 .nl-words h3, .nl-ask__label {
   display: flex; align-items: center; gap: 8px; margin: 0 0 12px;
@@ -2279,6 +2273,17 @@ tr:last-child td { border-bottom: 0; }
 }
 .nl-card2:nth-child(even) .nl-card2__e { rotate: 4deg; }
 .nl-main .nl-card2 .nl-text { font-size: 1rem; line-height: 1.65; }
+/* a photo beside the words it shows */
+.nl-card2__pic { flex: none; width: 250px; max-width: 100%; }
+.nl-card2__pic--wide { width: 100%; }
+.nl-card2__pic .photo { width: 100%; border-radius: 12px; cursor: zoom-in; }
+@media (max-width: 719px) { .nl-card2__pic { margin-top: 16px; } }
+@media (min-width: 720px) {
+  .nl-card2--pic { display: flex; align-items: center; gap: 24px; }
+  .nl-card2--pic > :first-child { flex: 1; min-width: 0; }
+  .nl-card2__pic { width: 184px; }
+  .nl-card2__pic--wide { width: 264px; }
+}
 /* "Looking Ahead": the card with a list, in the section's colour */
 .nl-card2--list { background: var(--c-pale) !important; border-color: var(--c-edge); border-style: dashed; border-width: 2px; }
 
@@ -2329,7 +2334,6 @@ tr:last-child td { border-bottom: 0; }
 .nlhead__grid:not(.nlhead__grid--solo) .nl-heroc { justify-content: flex-start; }
 .nl-heroc__h { margin: 4px 0 12px; font-size: var(--t-eyebrow); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--np-ink); }.nl-heroc .ico { width: 18px; height: 18px; color: var(--c-ink); }
 .nl-toc__e, .nl-heroc .nl-toc__e { flex: none; font-size: 18px; line-height: 1; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
-.nl-row--1 { grid-template-columns: minmax(0, 1fr); max-width: 620px; }
 /* when the hero already lists the sections, the list beside them is only for wide screens */
 @media (max-width: 1039px) { .nlhead:has(.nl-heroc) ~ .nlbody .nl-toc { display: none; } }
 
@@ -2372,9 +2376,9 @@ tr:last-child td { border-bottom: 0; }
   transition: transform 0.35s var(--bounce), box-shadow 0.3s ease;
 }
 .nl-card > a:hover { transform: translateY(-6px) rotate(-0.4deg); box-shadow: var(--shadow); color: inherit; }
-.nl-card__photo { position: relative; display: block; aspect-ratio: 16 / 10; background: var(--blue-pale); }
+.nl-card__photo { position: relative; flex: none; display: block; aspect-ratio: 16 / 10; background: var(--blue-pale); }
 .nl-card--ey .nl-card__photo { background: var(--green-pale); }
-.nl-card__photo img { width: 100%; height: 100%; object-fit: cover; }
+.nl-card__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .nl-card__blank { display: grid; place-items: center; height: 100%; color: var(--blue-light); }
 .nl-card__blank .ico { width: 48px; height: 48px; }
 .nl-card__ed {
